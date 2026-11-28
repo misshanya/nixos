@@ -118,6 +118,7 @@
       inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.default
 
       claude-code
+      codex
     ];
   };
 
